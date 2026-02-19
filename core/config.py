@@ -1,0 +1,15 @@
+# هنا بنحط الكونفج الافتراضي بتاع المشروع
+
+DEFAULT_PERSIST_DIR = "data/indices/chroma_contract"
+DEFAULT_COLLECTION_NAME = "contracts_v1"
+
+DEFAULT_CHUNK_SIZE = 1000
+DEFAULT_CHUNK_OVERLAP = 150
+
+DEFAULT_RETRIEVER_K = 12
+DEFAULT_RERANK_TOP_N = 4
+
+DEFAULT_MAX_CHARS = 3500
+
+DEFAULT_OLLAMA_MODEL = "qwen2.5:7b-instruct-q4_K_M"
+DEFAULT_TEMPERATURE = 0.3
